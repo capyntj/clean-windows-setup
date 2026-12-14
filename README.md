@@ -1,5 +1,7 @@
 # Clean Windows Setup
 
+coming soon
+
 A collection of Windows customizations designed to give Windows 11 a cleaner, more modern and visually appealing experience.
 
 > **Compatibility:** Windows 11 only (for now).
